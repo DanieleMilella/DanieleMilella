@@ -1,30 +1,13 @@
-# Hi there, I'm Daniele Milella 👋
+# Ciao, sono Daniele Milella
 
-### Frontend Developer | ITS Apulia Digital Graduate
+Junior Frontend Developer specializzato in React, Next.js, TypeScript e React Native, con basi full-stack in Laravel, Express/PostgreSQL e Drizzle.
 
-I am a **Developer 4.0**, certified by **ITS Apulia Digital Maker**. My mission is to bridge the gap between complex software logic and seamless user experiences. I specialize in building robust, scalable web applications with a focus on modern frontend architectures.
+- **Switch** (ottobre 2025 – giugno 2026): prodotto web React/Next.js, app mobile React Native, internazionalizzazione, componenti UI/grafici, bug fixing
+- **HER srl** (febbraio – luglio 2025): siti responsive con Laravel e Tailwind CSS
+- **ITS Apulia Digital Maker**, Developer 4.0 (EQF 5), voto finale 101/110
+- Portfolio: https://daniele-milella.vercel.app/
+- LinkedIn: https://www.linkedin.com/in/alfredo-daniele-milella-9b85ba302/
 
----
+**Stack principale:** React · Next.js · TypeScript · JavaScript · React Native · Tailwind CSS
 
-## 🛠 My Tech Stack
-
-| Technology | Badge |
-| :--- | :--- |
-| **React** | ![React](https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB) |
-| **TypeScript** | ![TypeScript](https://img.shields.io/badge/typescript-%23007acc.svg?style=for-the-badge&logo=typescript&logoColor=white) |
-| **HTML5** | ![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white) |
-| **CSS3** | ![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white) |
-
----
-
-## 🚀 Current Focus
-- 🌱 Deep-diving into the React ecosystem and advanced state management.
-- 🏗️ Crafting high-performance UIs that prioritize the end-user experience.
-
-## 📫 Connect with me
-- **Portfolio**: https://daniele-milella.vercel.app/
-- **LinkedIn**: [linkedin.com/in/alfredo-daniele-milella-9b85ba302/](https://www.linkedin.com/in/alfredo-daniele-milella-9b85ba302/)
-
----
-
-> "Great frontend development is where aesthetic design meets technical precision to create invisible, intuitive experiences."
+**Anche:** Laravel · Express · PostgreSQL · Drizzle · REST API · Git/GitHub · Postman · Python (livello base) · Docker (livello base)
