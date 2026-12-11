@@ -23,11 +23,11 @@ Sviluppo interfacce web e mobile curate e performanti, con basi full-stack in La
 | Ott 2025 – Giu 2026 | **Switch** | Prodotto web React/Next.js, app mobile React Native, internazionalizzazione, componenti UI/grafici, bug fixing |
 | Feb – Lug 2025 | **HER srl** | Siti responsive con Laravel e Tailwind CSS |
 
-🎓 **ITS Apulia Digital Maker** — Developer 4.0 (EQF 5), voto finale **101/110**
+🎓 **ITS Apulia Digital** — Developer 4.0 (EQF 5)
 
 ---
 
-## 🛠️ Stack principale
+## 🛠️ Stack tecnologico
 
 <div align="center">
 
@@ -39,12 +39,6 @@ Sviluppo interfacce web e mobile curate e performanti, con basi full-stack in La
 ![Tailwind CSS](https://img.shields.io/badge/Tailwind%20CSS-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white)
 ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
 ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
-
-</div>
-
-## 🧩 Anche nel mio toolkit
-
-<div align="center">
 
 ![Laravel](https://img.shields.io/badge/Laravel-FF2D20?style=for-the-badge&logo=laravel&logoColor=white)
 ![Express](https://img.shields.io/badge/Express-000000?style=for-the-badge&logo=express&logoColor=white)
