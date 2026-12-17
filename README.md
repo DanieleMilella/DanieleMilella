@@ -3,7 +3,7 @@
 # Ciao, sono Daniele Milella 👋
 
 ### Junior Frontend Developer
-**React · Next.js · TypeScript · React Native**
+**React · TypeScript ·**
 
 Sviluppo interfacce web e mobile curate e performanti, con basi full-stack in Laravel ed Express/PostgreSQL.
 
